@@ -1,0 +1,56 @@
+@font-face {
+    font-family: 'Triodion';
+    src: url(Triodion-Regular.otf);
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Indiction';
+    src: url(Indiction-Regular.otf);
+    font-weight: normal;
+    font-style: normal;
+}
+
+.cu p {
+    font-family: 'Triodion';
+    font-weight: normal;
+    font-style: normal;
+    font-size: 133%;
+}
+
+h3 {
+    font-weight: normal;
+    font-style: normal;
+    font-size: 100%;
+}
+
+.r { color: #c00; }
+.w { letter-spacing: .1em; }
+
+.bu {
+    height: 1em;
+    padding-right: 0.05em;
+    font-family: 'Indiction';
+    font-size: 300%;
+    float: left;
+    color: #c00;
+    margin-top: -0.1em;
+}
+
+p.cc { text-align: center; }
+
+.nav table {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.nav table td {
+    padding-left: 0.25em;
+    padding-right: 0.25em;
+}
+
+p {
+    margin-top: 0.25em;
+    margin-bottom: 0.25em;
+}
